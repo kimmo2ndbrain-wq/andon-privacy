@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andon – Tietosuojaseloste / Privacy Policy</title>
+<style>
+  body{font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#1a1a1a;line-height:1.6}
+  h1{font-size:1.6rem} h2{font-size:1.15rem;margin-top:1.8em} code{background:#f0f0f0;padding:1px 5px;border-radius:4px}
+  .muted{color:#666;font-size:.9rem}
+</style>
+</head>
+<body>
+<h1>Andon – Tietosuojaseloste</h1>
+<p class="muted">Päivitetty: 4.7.2026 · Sovellus: <code>secondbrain.andon</code> · Yhteys: kimmo.2ndbrain@gmail.com</p>
+
+<p><strong>Andon</strong> on tehdaskäyttöön tarkoitettu andon- ja viestintäsovellus, joka on suunniteltu
+toimimaan täysin paikallisesti tehtaan lähiverkossa ilman internet- tai pilviyhteyttä.</p>
+
+<h2>1. Mitä tietoja käsitellään</h2>
+<ul>
+  <li><strong>Häiriö- ja tilatiedot</strong> (andon-tapahtumat: nosto/kuittaus/ratkaisu) — luodaan ja jaetaan laitteiden kesken lähiverkossa.</li>
+  <li><strong>Viestit ja puhe (push-to-talk)</strong> — välitetään laitteelta toiselle samassa lähiverkossa reaaliaikaisesti.</li>
+  <li><strong>Laitteen/aseman tunniste</strong> — sovelluksen sisäinen tunniste tapahtumien yhdistämiseksi oikeaan asemaan.</li>
+</ul>
+
+<h2>2. Mihin tietoja käytetään</h2>
+<p>Tietoja käytetään yksinomaan sovelluksen toimintaan: tehtaan tilannekuvan näyttämiseen ja
+laitteiden väliseen viestintään. Tietoja ei käytetä profilointiin eikä mainontaan.</p>
+
+<h2>3. Tietojen siirto ja jakaminen</h2>
+<ul>
+  <li>Tiedot <strong>eivät poistu tehtaan lähiverkosta</strong>. Sovellus ei lähetä tietoja pilvipalveluihin eikä kehittäjälle.</li>
+  <li>Tietoja <strong>ei jaeta kolmansille osapuolille</strong>.</li>
+  <li>Sovelluksessa <strong>ei ole mainoksia eikä analytiikkaa</strong> (ei kolmannen osapuolen SDK-seurantaa).</li>
+</ul>
+
+<h2>4. Tietojen säilytys</h2>
+<p>Tapahtumat tallennetaan paikallisesti laitteille salattuun, allekirjoitettuun lokiin, ja säilytysaika
+on porrastettu tietotyypin mukaan: <strong>puhetta (push-to-talk-ääni) ei tallenneta nykyisessä versiossa</strong>,
+vaan se välitetään reaaliaikaisesti — jos puheen välivarastointi otetaan käyttöön tulevassa versiossa,
+tallenteet poistetaan viimeistään 24 tunnin kuluttua; <strong>viestisisältö säilyy noin 7 vuorokautta</strong>
+ja <strong>andon-tapahtumahistoria (nosto/kuittaus/ratkaisu) säilyy pidempään</strong> tuotannon seurantaa varten. Tiedot säilyvät vain hallituilla laitteilla ja poistuvat
+kun sovellus poistetaan tai laite tyhjennetään.</p>
+
+<h2>5. Käyttöoikeudet</h2>
+<p>Sovellus voi pyytää <strong>mikrofonin</strong> käyttöoikeutta push-to-talk-puhetta varten sekä
+<strong>lähiverkon</strong> käyttöoikeutta laitteiden löytämiseen. Mikrofonia käytetään vain aktiivisen
+puhelähetyksen aikana, eikä puhetta tallenneta pilveen.</p>
+<p><strong>Kamera:</strong> nykyinen versio ei pyydä eikä käytä kameran käyttöoikeutta. Tulevaisuudessa
+sovellukseen on suunniteltu valinnainen ominaisuus, jossa kameraa voitaisiin käyttää kuvan liittämiseksi
+vikailmoitukseen; tätä ominaisuutta ei ole vielä toteutettu, eikä sovellus pyydä kameraoikeutta tässä
+versiossa.</p>
+
+<h2>6. Lapset</h2>
+<p>Sovellus on tarkoitettu työkäyttöön hallituilla tehdaslaitteilla, ei lapsille.</p>
+
+<h2>7. Yhteystiedot</h2>
+<p>Tietosuojaa koskevat kysymykset: <strong>kimmo.2ndbrain@gmail.com</strong></p>
+
+<hr>
+<h1>Andon – Privacy Policy (English summary)</h1>
+<p><strong>Andon</strong> is a factory-floor andon &amp; communication app that runs entirely on the local
+network with no internet or cloud connection. Andon events, messages and push-to-talk audio are shared only
+between managed devices on the same local network. <strong>No data leaves the local network, no data is sent
+to the cloud or the developer, and no data is shared with third parties.</strong> The app contains no ads and
+no third-party analytics. Data is stored locally in a signed, encrypted event log on the managed devices only,
+with tiered retention: push-to-talk audio is relayed in real time and is not stored in the current version
+(if audio store-and-forward is enabled in a future version, clips are deleted within 24 hours), message
+content about 7 days, and andon event history kept longer for operational tracking. The microphone is used solely during active push-to-talk transmission and is
+never recorded to the cloud. The current version does not request or use camera access; a future optional
+feature may use the camera to attach a photo to an incident report, but this is not yet implemented and no
+camera permission is requested in this release. Contact: kimmo.2ndbrain@gmail.com.</p>
+</body>
+</html>
